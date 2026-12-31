@@ -2,7 +2,7 @@
 
 A curated list of 326 .NET libraries, frameworks and tools in 53 categories, grouped by the feature you need. Every entry says whether it is open source or commercial, and how mature it is.
 
-Customized from [awesome-dotnet](https://github.com/quozd/awesome-dotnet). Contributions are welcome: read the [contribution guidelines](contributing.md) first.
+Contributions are welcome: read the [contribution guidelines](contributing.md) first.
 
 Licenses and maturity scores were checked on 1 January 2027, against the latest stable version of each package. Licenses change, so confirm the terms of the version you install. This list is not legal advice.
 
